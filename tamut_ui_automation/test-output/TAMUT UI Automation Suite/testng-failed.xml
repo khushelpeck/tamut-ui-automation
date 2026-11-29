@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [TAMUT UI Automation Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="TAMUT Test Cases(failed)">
+    <classes>
+      <class name="tests.TAMUTTests">
+        <methods>
+          <include name="TC5_VerifyWomenPageThroughAlumni"/>
+          <include name="tearDown"/>
+          <include name="TC3_VerifyComputerScienceThroughAcademics"/>
+          <include name="TC2_VerifyComputerScienceThroughSearch"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.TAMUTTests -->
+    </classes>
+  </test> <!-- TAMUT Test Cases(failed) -->
+</suite> <!-- Failed suite [TAMUT UI Automation Suite] -->
